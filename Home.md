@@ -5,6 +5,18 @@
 本项目是 celaraze/chemex 重构版。原项目 chemex 名称弃用，需要老版本即 chemex IT
 资产管理系统的，请访问：[https://github.com/celaraze/chemex.git](https://github.com/celaraze/chemex.git) 。
 
+与 chemex 对比，CAT 有什么不同：
+
+1，CAT 采用全新架构设计，大量提升使用体验的细节，及紧跟最新版本潮流。
+
+2，CAT 大部分会还原 chemex 的基础功能，但部分设计可能由于实际业务需求将被弃用。
+
+3，重做了数据导出、导入功能，现在将提供一个更加人性化的方式。
+
+4，简化了部署需求。
+
+5，增加各类资产编号自动生成规则。
+
 ## 发行策略
 
 CAT 以滚动更新形式发布，具体版本号以发布日期标定。
