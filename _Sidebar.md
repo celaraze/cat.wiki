@@ -1,1 +1,1 @@
-1. 安装
+1. [安装](https://github.com/celaraze/cat/wiki/安装)
